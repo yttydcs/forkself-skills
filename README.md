@@ -7,3 +7,4 @@ AI Builder automatically provisions the default skills defined in [`manifest.jso
 ## Included Skills
 
 - **`kb-curator`** (`skills/kb-curator/SKILL.md`): Project-agnostic knowledge base bootstrapping, live-surface synthesis, 3-signal incremental sync (`kb_signals` + `--view turns`), and anti-bloat maintenance.
+- [`case-drive`](skills/case-drive/SKILL.md) lets users explicitly request Case tracking with `$case-drive`. It covers task ownership, handoffs, verification by the original reviewer and closure.
